@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Bobby
 
-<!--
-**bluker17/bluker17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a bioinformatics master's student working on genomics and computational biology, with a strong interest in genomic medicine and biotechnology.
 
-Here are some ideas to get you started:
+Most of my work is in Python, Bash, and R, focusing on biological data analysis and genomics workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently looking for Spring 2027 internships in bioinformatics and genomic medicine.
+
+I also occasionally build creative coding projects outside of school.
+
+### Fun facts
+- I have two cats
+- I enjoy abstract realism drawing
+- I like cooking, soccer, and listening to music
