@@ -4,7 +4,7 @@ I'm a bioinformatics master's student working on genomics and computational biol
 
 Most of my work is in Python, Bash, and R, focusing on biological data analysis and genomics workflows.
 
-I'm currently looking for Spring 2027 internships in bioinformatics and genomic medicine.
+I'm currently looking for internships in bioinformatics and genomic medicine.
 
 I also occasionally build creative coding projects outside of school.
 
