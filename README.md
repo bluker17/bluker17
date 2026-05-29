@@ -9,6 +9,6 @@ I'm currently looking for internships in bioinformatics and genomic medicine.
 I also occasionally build creative coding projects outside of school.
 
 ### Fun facts
-- I have two cats
+- I have two cats named Willow and Florence
 - I enjoy abstract realism drawing
 - I like cooking, soccer, and listening to music
